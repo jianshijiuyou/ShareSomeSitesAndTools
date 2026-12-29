@@ -109,6 +109,7 @@
 
 工具类网站
 ---------------------------------
+ - [Toolardo](https://toolardo.com/) - 免费的在线 PDF、Excel、图片和开发者工具集合；[PDF 转 Excel](https://toolardo.com/excel/pdf-to-excel) 支持本地 OCR 与批量转换，所选 PDF 文件在浏览器中处理。
  - [草料二维码](http://cli.im/)  
 	根据文字信息在线生成二维码
  - [pdf转word](https://smallpdf.com/zh-TW/pdf-to-word)  
